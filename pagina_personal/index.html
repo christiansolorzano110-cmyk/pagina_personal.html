@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Página personal - Christian Solórzano</title>
+  <meta name="description" content="Página personal sencilla con información, estudios y enlaces a redes sociales.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">
+          <img src="94def895-af5b-40a4-9cce-03635936819a.png" alt="Foto de perfil de Christian Solórzano">
+        </div>
+        <div>
+          <h1>Christian Solórzano</h1>
+          <p>Estudiante de la carrera de Tecnologías de la Información en la Universidad Técnica de Manabí</p>
+        </div>
+      </div>
+
+      <nav class="socials">
+        <a class="social-link whatsapp" href="https://wa.me/+59387548953" target="_blank">WhatsApp</a>
+        <a class="social-link instagram" href="https://instagram.com/christiansolorzano10" target="_blank">Instagram</a>
+        <a class="social-link facebook" href="https://facebook.com/christiansolorzano110" target="_blank">Facebook</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Sobre mí</h2>
+        <p>Soy estudiante apasionado por la tecnología, la programación y la innovación digital. Me encuentro cursando quinto semestre de la carrera de Tecnologías de la Información en la Universidad Técnica de Manabí, con interés en el desarrollo web, redes y ciberseguridad.</p>
+      </section>
+
+      <aside class="card">
+        <h3>Contacto</h3>
+        <p><strong>Email:</strong> christiansolorzano110@gmail.com</p>
+        <p><strong>Teléfono:</strong> +593 98 754 8953</p>
+        <p><strong>Ubicación:</strong> Portoviejo, Ecuador</p>
+      </aside>
+    </main>
+
+    <footer>
+      &copy; <span id="year"></span> Christian Solórzano — Página personal hecha con HTML y CSS básico.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
